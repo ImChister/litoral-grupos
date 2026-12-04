@@ -1,0 +1,21 @@
+/* ========================================
+   FOOTER
+======================================== */
+footer {
+  background: var(--nav);
+  background-color: #001e50;
+opacity: 1;
+background: radial-gradient(circle, transparent 20%, #001e50 20%, #001e50 80%, transparent 80%, transparent), radial-gradient(circle, transparent 20%, #001e50 20%, #001e50 80%, transparent 80%, transparent) 17.5px 17.5px, linear-gradient(#04375e 1.4000000000000001px, transparent 1.4000000000000001px) 0 -0.7000000000000001px, linear-gradient(90deg, #04375e 1.4000000000000001px, #001e50 1.4000000000000001px) -0.7000000000000001px 0;
+background-size: 35px 35px, 35px 35px, 17.5px 17.5px, 17.5px 17.5px;
+  padding: 1.5rem clamp(1rem, 5vw, 6rem);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer-copy {
+  color: var(--white);
+  font-size: .9rem;
+}
