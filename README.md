@@ -1,1 +1,13 @@
-# litoral-grupos
+# --- [LITORAL GRUPOS](https://www.litoralgrupos.com/) --- 
+
+> ### PAGINA WEB CREADA CON HTML Y CSS
+  > DISEÑO PROPIO PENSADO PARA EMPRESA DE VENTA DE GRUPOS ELECTROGENOS. \
+  > ARQUITECTURA SENCILLA DE UNA SOLA PAGINA CON SECCIONES CLARAS Y NAVEGACION SIMPLE. \
+  > ENFOCADA EN LA EXPERIENCIA DE USUARIO, CON UN DISEÑO LIMPIO Y TIPOGRAFIA LEGIBLE. \
+  > ZONA DE CONTACTO DESTACADA PARA FACILITAR LA COMUNICACION CON LOS CLIENTES POTENCIALES. \
+  > COMPATIBLE CON DISPOSITIVOS MOVILES GRACIAS A SU DISEÑO RESPONSIVO, ASEGURANDO UNA NAVEGACION OPTIMA. \
+  > CREADA POR: LAUTARO JESUS BLANCO - DESARROLLADOR FRONTEND \
+  >> EMAIL: 8.blanco@proton.me \
+  > ROSARIO, SANTA FE, ARGENTINA - 2026 
+
+### REPOS: [![](https://img.shields.io/badge/ImChister-0969da?style=for-the-badge&labelColor=black&logo=github)](https://github.com/ImChister/) WEBSITE: [![](https://img.shields.io/badge/ImChister-0969da?style=for-the-badge&labelColor=black&logo=HTMX)](https://imchister.github.io/) 
