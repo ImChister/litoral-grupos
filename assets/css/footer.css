@@ -19,3 +19,13 @@ background-size: 35px 35px, 35px 35px, 17.5px 17.5px, 17.5px 17.5px;
   color: var(--white);
   font-size: .9rem;
 }
+
+a{
+  color: var(--white);
+  text-decoration: none;
+}
+
+a .gth{
+  width: auto;
+  filter: invert(1);
+}
