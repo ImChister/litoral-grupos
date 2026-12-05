@@ -9,6 +9,6 @@
   > CREADA POR: LAUTARO JESUS BLANCO - DESARROLLADOR FRONTEND \
   > EMAIL: 8.blanco@proton.me \
   > ROSARIO, SANTA FE, ARGENTINA - 2026 
-
+  > 
   > ### REPOS: [![](https://img.shields.io/badge/ImChister-0969da?style=for-the-badge&labelColor=black&logo=github)](https://github.com/ImChister/)  
   > ### WEBSITE: [![](https://img.shields.io/badge/ImChister-0969da?style=for-the-badge&labelColor=black&logo=HTMX)](https://imchister.github.io/) 
